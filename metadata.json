@@ -1,0 +1,6 @@
+{
+  "name": "Chrono-Prism",
+  "description": "CHRONO-PRISM: ECHOES OF LIGHT by Studio RP 956 — 3D & 2D Hyper-Physics spatial-temporal optical puzzle game with rigid-body dynamics, Hooke's Law springs, gravity pendulums, temporal echoes, and 50MB+ bundle builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
